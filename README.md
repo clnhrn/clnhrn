@@ -4,6 +4,8 @@ I'm a data and AI engineer in the Philippines 🇵🇭. I work on scrapers, pipe
  
 AI is only as good as the data you feed it, so I build the pipelines behind it. Somebody has to. 🤷
  
+🌐 See my work at **[celinehernia.com](https://celinehernia.com)**
+ 
 ## 🔭 Right now
  
 🏗️ Finalizing **[olist-warehouse](https://github.com/clnhrn/olist-warehouse)**: a BigQuery data warehouse built from about 100,000 real e-commerce orders. Ask it a business question in plain English and an AI agent writes the SQL. It got 50 of 50 scored test questions right, at under a cent each.
